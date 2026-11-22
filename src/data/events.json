@@ -424,7 +424,7 @@
     "monthKey": "2026-11",
     "monthLabel": "November 2026",
     "monthShort": "Nov",
-    "past": false,
+    "past": true,
     "location": "Overland Park, KS",
     "url": "https://gobblergrindmarathon.com/"
   },
@@ -437,7 +437,7 @@
     "monthKey": "2026-11",
     "monthLabel": "November 2026",
     "monthShort": "Nov",
-    "past": false,
+    "past": true,
     "location": "Knob Noster, MO",
     "url": "https://runsignup.com/Race/MO/KnobNoster/TheMidwestUltraTrailClassic"
   },
