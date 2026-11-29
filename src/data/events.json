@@ -450,7 +450,7 @@
     "monthKey": "2026-11",
     "monthLabel": "November 2026",
     "monthShort": "Nov",
-    "past": false,
+    "past": true,
     "location": "Commerce Township, MI",
     "url": "https://runsignup.com/Race/MI/CommerceTownship/BlackToenailFridayHalf"
   },
@@ -463,7 +463,7 @@
     "monthKey": "2026-11",
     "monthLabel": "November 2026",
     "monthShort": "Nov",
-    "past": false,
+    "past": true,
     "location": "Eau Claire, WI",
     "url": "https://eauclaire.festivalfoodsturkeytrot.com/"
   },
