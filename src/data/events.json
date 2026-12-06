@@ -476,7 +476,7 @@
     "monthKey": "2026-12",
     "monthLabel": "December 2026",
     "monthShort": "Dec",
-    "past": false,
+    "past": true,
     "location": "Clear Lake, IA",
     "url": "https://clearlakeiowa.com/light-up-the-night-at-the-lights-on-5k/"
   },
@@ -489,7 +489,7 @@
     "monthKey": "2026-12",
     "monthLabel": "December 2026",
     "monthShort": "Dec",
-    "past": false,
+    "past": true,
     "location": "Minnesota City, MN",
     "url": "https://www.stormsportingevents.org/event-details/storm-the-bluffs"
   },
