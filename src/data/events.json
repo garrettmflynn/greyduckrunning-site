@@ -502,7 +502,7 @@
     "monthKey": "2026-12",
     "monthLabel": "December 2026",
     "monthShort": "Dec",
-    "past": false,
+    "past": true,
     "location": "Bloomer, WI",
     "url": "https://sites.google.com/namicv.org/positive-vector-chippewavalley/home?pli=1&authuser=0"
   },
@@ -515,7 +515,7 @@
     "monthKey": "2026-12",
     "monthLabel": "December 2026",
     "monthShort": "Dec",
-    "past": false,
+    "past": true,
     "location": "Wellington, OH",
     "url": "https://runsignup.com/Race/OH/Wellington/WinterThorn"
   },
