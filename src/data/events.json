@@ -528,7 +528,7 @@
     "monthKey": "2026-12",
     "monthLabel": "December 2026",
     "monthShort": "Dec",
-    "past": false,
+    "past": true,
     "location": "Minneapolis, MN",
     "url": "https://www.reindeerrun.com/"
   },
@@ -541,7 +541,7 @@
     "monthKey": "2026-12",
     "monthLabel": "December 2026",
     "monthShort": "Dec",
-    "past": false,
+    "past": true,
     "location": "Rockford, IL",
     "url": "https://runsignup.com/Race/IL/Rockford/TourdeTrails"
   },
