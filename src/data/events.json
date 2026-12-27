@@ -554,7 +554,7 @@
     "monthKey": "2026-12",
     "monthLabel": "December 2026",
     "monthShort": "Dec",
-    "past": false,
+    "past": true,
     "location": "Flushing, MI",
     "url": "https://runsignup.com/Race/MI/Flushing/NewYearsResolutionRace"
   },
@@ -567,7 +567,7 @@
     "monthKey": "2026-12",
     "monthLabel": "December 2026",
     "monthShort": "Dec",
-    "past": false,
+    "past": true,
     "location": "Fairborn, OH",
     "url": "https://runsignup.com/Race/OH/Fairborn/RunOhioRacesChristmas5MileFunRun5k10k15k?aflt_token=vkmwDmweQ4iCYn8otSOOnKQ3vCO8buOw"
   },
